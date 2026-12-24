@@ -16,7 +16,7 @@ DynamicArray::~DynamicArray() {
 //Main functions
 void DynamicArray::pushBack(int value) {
     if (capacity_ == size_) {
-        size_t newCapacity = (capacity_ == 0) ? capacity_ = 1 : capacity_ * 2;
+        size_t newCapacity = (capacity_ == 0) ? 1 : capacity_ * 2;
         resize(newCapacity);
     }
     data_[size_] = value;
@@ -35,7 +35,7 @@ void DynamicArray::insertAt(size_t index, int data) {
         throw std::out_of_range("Index out of range for insertAt.");
     }
     if (capacity_ == size_) {
-        size_t newCapacity = (capacity_ == 0) ? capacity_ = 1 : capacity_ * 2;
+        size_t newCapacity = (capacity_ == 0) ? 1 : capacity_ * 2;
         resize(newCapacity);
     }
 
